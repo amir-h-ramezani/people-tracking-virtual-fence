@@ -1,0 +1,51 @@
+{
+  "detector": {
+    "confidence_threshold": 0.35,
+    "high_threshold": 0.75,
+    "head_fraction": 0.3
+  },
+  "tracker": {
+    "association_threshold": 0.35,
+    "max_lost_frames": 30,
+    "ghost_lifetime": 120,
+    "ghost_distance_threshold": 80.0,
+    "weights": {
+      "iou": 0.15,
+      "appearance": 0.3,
+      "motion": 0.2,
+      "seniority": 0.1,
+      "centroid": 0.1,
+      "direction": 0.15
+    },
+    "motion_sigma": 30.0,
+    "centroid_sigma": 50.0,
+    "seniority_constant": 50.0
+  },
+  "fence": {
+    "normalized": true,
+    "points": [
+      [
+        0.25,
+        0.1
+      ],
+      [
+        0.75,
+        0.1
+      ],
+      [
+        0.75,
+        0.85
+      ],
+      [
+        0.25,
+        0.85
+      ]
+    ]
+  },
+  "output": {
+    "video_name": "annotated.mp4",
+    "events_name": "events.csv",
+    "occupancy_name": "occupancy.csv",
+    "codec": "mp4v"
+  }
+}

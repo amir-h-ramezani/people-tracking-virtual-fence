@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Videos and derived outputs
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+outputs/
+tracking_log.csv
+events.csv
+occupancy.csv
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Private or customer data
+data/
+videos/
+private_data/
+customer_data/
+
+# Build
+build/
+dist/

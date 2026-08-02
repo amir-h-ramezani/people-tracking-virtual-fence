@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "people-tracking-virtual-fence"
+version = "1.0.0"
+description = "Multi-object people tracking and virtual-fence occupancy analytics."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [
+  {name = "Amir Hossein Ramezani", email = "ramezani.a.h.work@gmail.com"}
+]
+dependencies = [
+  "torch>=2.0,<3",
+  "torchvision>=0.15,<1",
+  "opencv-python>=4.8,<5",
+  "numpy>=1.24,<3",
+  "scipy>=1.10,<2"
+]
+
+[project.scripts]
+people-tracker = "people_tracker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
